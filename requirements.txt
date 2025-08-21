@@ -1,0 +1,7 @@
+plotly
+dash
+pandas
+openpyxl
+xlrd
+kaleido
+gunicorn
